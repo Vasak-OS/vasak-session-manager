@@ -1,7 +1,7 @@
 {
 	"name": "vasak-session-manager",
 	"private": true,
-	"version": "0.10.5",
+	"version": "0.10.6",
 	"type": "module",
 	"scripts": {
 		"dev": "vite",
@@ -11,28 +11,28 @@
 		"test": "bun test"
 	},
 	"dependencies": {
-		"@tailwindcss/vite": "^4.3.3",
-		"@tauri-apps/api": "^2.12.1",
-		"@vasakgroup/plugin-config-manager": "^2.13.0",
-		"@vasakgroup/plugin-vicons": "^2.2.2",
-		"@vasakgroup/tauri-plugin-i18n": "^2.3.1",
-		"@vasakgroup/vue-libvasak": "^2.23.0",
-		"pinia": "^4.0.3",
-		"vue": "^3.5.43"
+		"@tailwindcss/vite": "^4.3.5",
+		"@tauri-apps/api": "^2.13.0",
+		"@vasakgroup/plugin-config-manager": "^2.13.1",
+		"@vasakgroup/plugin-vicons": "^2.2.3",
+		"@vasakgroup/tauri-plugin-i18n": "^2.3.2",
+		"@vasakgroup/vue-libvasak": "^2.24.0",
+		"pinia": "^4.1.0",
+		"vue": "^3.5.47"
 	},
 	"devDependencies": {
-		"@happy-dom/global-registrator": "^20.14.5",
-		"@tailwindcss/postcss": "^4.3.3",
-		"@tauri-apps/cli": "^2.12.1",
-		"@types/node": "^26.6.4",
-		"@vitejs/plugin-vue": "^6.0.9",
-		"@vue/compiler-sfc": "^3.5.43",
-		"@vue/test-utils": "^2.5.1",
-		"postcss": "^8.5.28",
-		"tailwindcss": "^4.3.3",
+		"@happy-dom/global-registrator": "^20.14.6",
+		"@tailwindcss/postcss": "^4.3.5",
+		"@tauri-apps/cli": "^2.13.0",
+		"@types/node": "^26.6.11",
+		"@vitejs/plugin-vue": "^6.1.1",
+		"@vue/compiler-sfc": "^3.5.47",
+		"@vue/test-utils": "^2.6.0",
+		"postcss": "^8.5.34",
+		"tailwindcss": "^4.3.5",
 		"typescript": "^5.9.3",
-		"vite": "^7.3.6",
-		"vue-tsc": "^3.3.12"
+		"vite": "^7.3.8",
+		"vue-tsc": "^3.4.1"
 	},
 	"vasak": {
 		"bibliotecasAtrasadas": {
