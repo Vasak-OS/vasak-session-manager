@@ -5,6 +5,7 @@ mod auth;
 #[path = "./commands/background.rs"]
 mod background;
 mod background_color;
+pub mod instancia_unica;
 #[path = "./commands/keyboard.rs"]
 mod keyboard;
 mod lock;
@@ -62,6 +63,14 @@ pub(crate) fn default_locale() -> String {
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
+        // Instancia única: va de los primeros, antes de que arranque el resto,
+        // para que la segunda invocación se resuelva cuanto antes y no empiece a
+        // levantar backend. Su callback corre dentro del proceso vivo con el
+        // `argv`+`cwd` del segundo; el greeter no abre por argumento, así que
+        // sólo trae `main` al frente. Ver `instancia_unica`.
+        .plugin(tauri_plugin_single_instance::init(|app, _argv, _cwd| {
+            instancia_unica::traer_al_frente(app);
+        }))
         .plugin(tauri_plugin_i18n_vsk::init_with_path(
             Some(default_locale()),
             locales_dir(),

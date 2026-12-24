@@ -1,6 +1,6 @@
 [package]
 name = "vasak-session-manager"
-version = "0.10.7"
+version = "0.11.0"
 description = "VasakOS session manager (display manager / greeter)"
 authors = ["Vasak Group", "Joaquin (Pato) Decima"]
 edition = "2021"
@@ -53,6 +53,9 @@ base64 = "0.23"
 libc = "0.2.190"
 tauri-plugin-i18n-vsk = "2.1.1"
 tauri-plugin-config-manager = "2.13"
+# Instancia única: al reabrir el greeter con la app ya corriendo, trae al frente
+# la ventana existente en vez de levantar un segundo backend (Vasak-OS/.github#60).
+tauri-plugin-single-instance = "2"
 # Los iconos de las aplicaciones con avisos: hay que resolverlos contra el tema.
 tauri-plugin-vicons = "2"
 gtk = "0.18"
